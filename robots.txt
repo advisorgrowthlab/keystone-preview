@@ -1,0 +1,18 @@
+# Keystone Planning Partners — Launch-ready crawler policy for traditional search and AI answer engines.
+# During staging, each HTML document carries <meta name="robots" content="noindex, nofollow" /> until compliance approves launch.
+User-agent: *
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://kppadvisors.com/sitemap.xml
